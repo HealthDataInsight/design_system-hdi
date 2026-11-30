@@ -45,7 +45,7 @@ Chosen option: "{title of option 1}", because
 {describe how the implementation of/compliance with the ADR is validated. E.g., by a review or an ArchUnit test}
 
 <!-- This is an optional element. Feel free to remove. -->
-## Pros and Cons of the Options
+## Advantages and Disadvantages of the Options
 
 ### {title of option 1}
 
