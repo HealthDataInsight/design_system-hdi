@@ -11,6 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Bumped `design_system` to `~> 0.17.0`; HDI summary cards inherit the new `heading_level:` option
 - The HDI layout's sidebar logo now links to the overridable `ds_root_path` instead of `main_app.root_path`
+- Reworded the code of conduct, ADR template and changelog to avoid wording that alex flags
 
 ### Fixed
 
@@ -20,7 +21,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Added grouped HDI sidebar navigation: items with an `options[:group]` label are rendered under collapsible (`<details>`) section headings
 - Added the paragraph builder to mirror `design_system`'s `ds_paragraph`
-- Added the inset text builder, inheriting the NHS UK implementation
+- Added the inset text builder, inheriting the `Nhsuk` implementation
 - Added the grid builder, inheriting the generic implementation
 - Added the code builder, inheriting the generic implementation
 - Added the action link component
@@ -34,7 +35,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Added HDI component tests for fixed elements and lead paragraph, mirroring `design_system` coverage
 - Moved HDI breadcrumb home/divider icons from inline SVG markup into `hdi-frontend` CSS (`::before`), matching GOV.UK/NHS separators and `.hdi-back-link`
 - Migrated remaining HDI PORO builders (`button`, `grid`, `paragraph`, `inset_text`, `link`, `notification`/`alert`, `summary_list`, `tab`, `table`, breadcrumbs) to ViewComponents to match `design_system` 0.15.1; empty subclasses inherit parent markup where HDI structure matches
-- Made `FixedElements` an empty NHS UK subclass (caption-m comes from GOV.UK headings)
+- Made `FixedElements` an empty `Nhsuk` subclass (caption-m comes from GOV.UK headings)
 - Updated `design_system` dependency to `~> 0.15.1`
 - Migrated the HDI `panel`, `callout`, `details`, `heading`, and `action_link` adapters from PORO builders to ViewComponents, and added `list` and `start_button` components, to match `design_system` 0.14.0 (no API change)
 - Updated `render_notice` to accept `content_heading:` (replacing `header:`) and render it, matching the `design_system` 0.14.0 notification API
