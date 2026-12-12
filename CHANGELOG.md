@@ -16,6 +16,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- `ds_alert` now HTML-escapes a plain string message (as the generic alert does) and renders block content unchanged, instead of filtering both through a narrow tag allowlist that dropped `<strong>`, `class` and other design system markup
 - Fixed the HDI `PaginationRenderer` emitting ARIA attributes as a stringified Ruby hash (e.g. `aria="{:current=>...}"`)
 
 ### Added

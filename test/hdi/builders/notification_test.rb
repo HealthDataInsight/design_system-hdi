@@ -58,11 +58,25 @@ module DesignSystem
           end
         end
 
-        test 'rendering hdi alert with sanitisation' do
-          @output_buffer = ds_alert('<p>Test alert!</p>')
+        test 'rendering hdi alert escapes markup in a string message' do
+          @output_buffer = ds_alert('<p>Test <a href="https://example.com">alert</a>!</p>')
 
-          assert_select 'div.hdi-notification-banner.hdi-notification-banner__alert' do
-            assert_select 'div.hdi-notification-banner__content span[data-test="alert"]', text: 'Test alert!'
+          assert_select 'div.hdi-notification-banner__content span[data-test="alert"]',
+                        text: '<p>Test <a href="https://example.com">alert</a>!</p>' do
+            assert_select 'p', false
+            assert_select 'a', false
+          end
+        end
+
+        test 'rendering hdi alert keeps block markup and classes' do
+          @output_buffer = ds_alert do
+            safe_join([content_tag(:strong, 'Alert with block:'), ' see ',
+                       link_to('a link', '#', class: 'hdi-link')])
+          end
+
+          assert_select 'div.hdi-notification-banner__content span[data-test="alert"]' do
+            assert_select 'strong', 'Alert with block:'
+            assert_select 'a.hdi-link[href="#"]', 'a link'
           end
         end
       end
