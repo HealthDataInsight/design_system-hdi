@@ -25,8 +25,8 @@ module DesignSystem
 
       def alert_content(msg)
         content_tag(:div, class: "#{brand}-notification-banner__content") do
-          content_tag(:span, sanitize(msg.to_s, tags: %w[b p br a], attributes: %w[href target]),
-                      'data-test': 'alert')
+          # Like the generic alert: plain strings are escaped, block (html_safe) content renders as-is.
+          content_tag(:span, msg, 'data-test': 'alert')
         end
       end
     end
