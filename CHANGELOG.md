@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Upgraded the `sqlite3` development dependency to `~> 2.10` (>= 2.10.2) to pick up upstream memory-safety and long-string fixes
 - Bumped `design_system` to `~> 0.17.0`; HDI summary cards inherit the new `heading_level:` option
 - The HDI layout's sidebar logo now links to the overridable `ds_root_path` instead of `main_app.root_path`
 - Updated the code of conduct to Contributor Covenant 3.0
@@ -34,6 +35,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Upgraded the `sqlite3` development dependency to `~> 2.10` (>= 2.10.2) to pick up upstream memory-safety and long-string fixes
 - Migrated HDI `code` and `fixed_elements` adapters from PORO builders to ViewComponents to match `design_system` 0.15.2; raised minimum Rails to 7.2
 - Updated `design_system` dependency to `~> 0.15.2`
 - Added HDI component tests for fixed elements and lead paragraph, mirroring `design_system` coverage
