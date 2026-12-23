@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Upgraded the `loofah` dependency (pulled in by `rails-html-sanitizer`) to 2.25.3, with `nokogiri` 1.19.7, to pick up upstream fixes for URI sanitising
 - Upgraded the `rexml` dependency (pulled in by `selenium-webdriver`) to 3.4.2 to pick up upstream fixes for parsing malformed XML
 - Upgraded the `sqlite3` development dependency to `~> 2.10` (>= 2.10.2) to pick up upstream memory-safety and long-string fixes
 - Bumped `design_system` to `~> 0.17.0`; HDI summary cards inherit the new `heading_level:` option
