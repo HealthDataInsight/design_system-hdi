@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Upgraded the `rexml` dependency (pulled in by `selenium-webdriver`) to 3.4.2 to pick up upstream fixes for parsing malformed XML
 - Upgraded the `sqlite3` development dependency to `~> 2.10` (>= 2.10.2) to pick up upstream memory-safety and long-string fixes
 - Bumped `design_system` to `~> 0.17.0`; HDI summary cards inherit the new `heading_level:` option
 - The HDI layout's sidebar logo now links to the overridable `ds_root_path` instead of `main_app.root_path`
